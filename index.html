@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <load src="src/components/shared/head.html" />
+  </head>
+  <body class="bg-gray-100">
+    <load src="src/components/shared/header.html" />
+    <main>
+      <load
+        src="src/components/home-page-1/hero.htm"
+        description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque, nisi. Natus, provident accusamus impedit minima harum corporis iusto."
+      />
+      <section class="py-12 space-y-10">
+        <div class="container mx-auto">
+          <button
+            id="modalAction"
+            class="px-4 py-2 bg-sky-500 text-white rounded-md text-sm font-normal cursor-pointer"
+          >
+            Learn More
+          </button>
+          <div
+            id="modalOverlay"
+            class="absolute h-full w-full bg-black/10 top-0 left-0 modal-close"
+          >
+            <div
+              id="modalContent"
+              class="max-w-lg p-7 rounded-xl bg-white fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full space-y-2.5"
+            >
+              <button
+                id="modal-close-btn"
+                class="absolute -right-8 -top-8 flex items-center justify-center size-8 bg-white rounded-full cursor-pointer"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-5"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6 18 18 6M6 6l12 12"
+                  />
+                </svg>
+              </button>
+              <p class="text-xl font-medium text-slate-900">
+                Customer support messaging
+              </p>
+              <p class="text-sm text-slate-600 max-w-xs">
+                Until recently, the prevailing view asumed lorem ipsum was born
+                as nonsense text.
+              </p>
+              <button
+                class="rounded-full px-4 py-2 bg-black text-white text-sm"
+              >
+                Read More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="container mx-auto">
+          <div class="max-w-2xl mx-auto space-y-3">
+            <div class="accordion-item">
+              <div class="accordion-header" data-accordion-target="content1">
+                What is the primary role of a business agency?
+                <svg
+                  class="size-5 text-gray-500 rotate-icon"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  ></path>
+                </svg>
+              </div>
+              <div id="content1" class="accordion-content">
+                <p>
+                  A business agency's primary role is to help businesses achieve
+                  their goals through strategic planning, marketing, and various
+                  other services. A business agency's primary role is to help
+                  businesses achieve their goals through strategic planning,
+                  marketing, and various other services.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <load src="src/components/shared/footer.html" />
+  </body>
+</html>
